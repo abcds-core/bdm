@@ -120,18 +120,39 @@
     "name": "Christy L. Hom, PhD",
     "link": "https://faculty.uci.edu/profile/?facultyId=6038",
     "title": "Associate Clinical Professor",
-    "department": "Psychiatry & Human Behavior",
-    "center": "",
-    "organization": "University of California, Irvine",
+    "email": "",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Psychiatry & Human Behavior",
+        "organization": "University of California, Irvine",
+        "address": ""
+      }
+    ],
     "image": "https://faculty.uci.edu/get_image?facultyId=6038"
   },
   {
     "name": "Sigan Hartley, PhD",
     "link": "https://www.waisman.wisc.edu/staff/hartley-sigan",
     "title": "Professor",
-    "department": "Human Ecology",
-    "center": "Waisman Center",
-    "organization": "University of Wisconsin-Madison",
+    "email": "",
+    "affiliations": [
+      {
+        "center": "Waisman Center",
+        "school": "",
+        "department": "",
+        "organization": "University of Wisconsin-Madison",
+        "address": ""
+      },
+      {
+        "center": "",
+        "school": "School of Human Ecology",
+        "department": "Human Development and Family Studies",
+        "organization": "University of Wisconsin-Madison",
+        "address": ""
+      }
+    ],
     "image": "https://www.waisman.wisc.edu/wp-content/uploads/sites/699/2018/06/Hartley-Sigan-400x400-1.jpg"
   },
   {
