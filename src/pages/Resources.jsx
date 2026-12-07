@@ -10,7 +10,7 @@ const RESOURCES = [
   {
     label: "Vignettes",
     description: "Tutorials on How to Work with ABC-DS Data",
-    href: "https://abcds-core.github.io/documentation/",
+    href: "https://abcds-core.github.io/vignettes/",
   },
   {
     label: "KBIT-2 Calculator",
