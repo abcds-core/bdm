@@ -39,9 +39,10 @@ export default function TeamMembers() {
               )}
               <h3 className="team-member__name">{member.name}</h3>
             </div>
-
             <p className="team-member__title">{member.title}</p>
-            <p className="team-member__org">{member.organization}</p>
+            <p className="team-member__org">
+              {member.affiliations[0].organization}
+            </p>
           </div>
         </div>
       ))}
