@@ -69,15 +69,11 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
   function handleGenerate() {
     onGenerate?.({
       title: title.trim(),
-      authors: ordered.map(
-        ({ name, center, department, organization, isGuest }) => ({
-          name,
-          center,
-          department,
-          organization,
-          isGuest,
-        }),
-      ),
+      authors: ordered.map(({ name, affiliations, isGuest }) => ({
+        name,
+        affiliations,
+        isGuest,
+      })),
     });
   }
   return (
@@ -118,7 +114,7 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
               </div>
               <span className="tpb__note-name">{member.name}</span>
               <span className="tpb__note-org">
-                {member.organization}
+                {member.affiliations[0].organization}
                 {member.isGuest && <em className="tpb__guest-tag"> · guest</em>}
               </span>
             </div>
@@ -178,7 +174,9 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
             <div key={member.id} className="tpb__pool-card">
               <div className="tpb__pool-card-text">
                 <span className="tpb__name">{member.name}</span>
-                <span className="tpb__org">{member.organization}</span>
+                <span className="tpb__org">
+                  {member.affiliations[0].organization}
+                </span>
               </div>
               <button
                 type="button"
