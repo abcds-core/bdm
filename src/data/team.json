@@ -3,131 +3,236 @@
     "name": "Brian C. Helsel, PhD",
     "link": "https://www.kumc.edu/bhelsel.html",
     "title": "Assistant Professor",
-    "department": "Neurology",
-    "center": "University of Kansas Alzheimer’s Disease Center",
-    "organization": "University of Kansas Medical Center",
+    "email": "bhelsel@kumc.edu",
+    "affiliations": [
+      {
+        "center": "KU Alzheimer’s Disease Research Center",
+        "school": "",
+        "department": "Neurology",
+        "organization": "University of Kansas Medical Center",
+        "address": "4350 Shawnee Mission Pkwy, Fairway, KS, United States of America, 66205"
+      }
+    ],
     "image": "https://github.com/bhelsel/presentationsR/raw/main/inst/images/helselProfile.jpg"
   },
   {
-    "name": "Howard Andrews, PhD",
+    "name": "Howard F. Andrews, PhD",
     "link": "https://www.columbiapsychiatry.org/profile/howard-f-andrews-phd",
     "title": "Associate Professor",
-    "department": "Psychiatry",
-    "center": "",
-    "organization": "Columbia University",
+    "email": "Howard.Andrews@nyspi.columbia.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Psychiatry",
+        "organization": "Columbia University",
+        "address": "1051 Riverside Drive New York, NY, United States of America, 10032"
+      }
+    ],
     "image": "https://www.columbiapsychiatry.org/sites/default/files/styles/cola_media_520/public/cups-profile/headshot/5247c0f0-e3a3-11ea-b94c-313f6b4d624c.jpg?itok=bgfaq8Ye"
   },
   {
     "name": "Dana Tudorascu, PhD",
     "link": "https://www.psychiatry.pitt.edu/about-us/our-people/faculty/dana-l-tudorascu-phd",
     "title": "Associate Professor",
-    "department": "Psychiatry",
-    "center": "",
-    "organization": "University of Pittsburgh",
+    "email": "dlt30@pitt.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "Medicine",
+        "department": "Psychiatry",
+        "organization": "University of Pittsburgh",
+        "address": "3811 O'Hara St., Pittsburgh, PA, United States of America, 15213"
+      }
+    ],
     "image": "https://www.psychiatry.pitt.edu/sites/default/files/styles/faculty_headshot/public/2021-08/TudorascuDana.png.webp?h=fed4b1f5&itok=ogJ4cAgQ"
   },
   {
     "name": "Benjamin Handen, PhD",
     "link": "https://www.psychiatry.pitt.edu/about-us/our-people/faculty/benjamin-l-handen-phd",
     "title": "Professor",
-    "department": "Psychiatry",
-    "center": "",
-    "organization": "University of Pittsburgh",
+    "email": "handenbl@upmc.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "Medicine",
+        "department": "Psychiatry",
+        "organization": "University of Pittsburgh",
+        "address": "3811 O'Hara St., Pittsburgh, PA, United States of America, 15213"
+      }
+    ],
     "image": "https://www.psychiatry.pitt.edu/sites/default/files/styles/faculty_headshot/public/2026-06/Handen%2C%20Ben.jpg.webp?h=fed4b1f5&itok=guTylGHB"
   },
   {
     "name": "Bradley T. Christian, PhD",
     "link": "https://www.psychiatry.wisc.edu/staff/christian-bradley",
     "title": "Professor",
-    "department": "Psychiatry",
-    "center": "Waisman Center",
-    "organization": "University of Wisconsin-Madison",
+    "email": "bchristian@wisc.edu",
+    "affiliations": [
+      {
+        "center": "Waisman Center",
+        "school": "",
+        "department": "Medical Physics",
+        "organization": "University of Wisconsin-Madison",
+        "address": "1500 Highland Ave., Madison, WI, United States of America, 53705"
+      },
+      {
+        "center": "",
+        "school": "Medicine and Public Health",
+        "department": "Psychiatry",
+        "organization": "University of Wisconsin-Madison",
+        "address": "6001 Research Park Blvd, Madison, WI, United States of America, 53719"
+      }
+    ],
     "image": "https://www.psychiatry.wisc.edu/wp-content/uploads/2018/06/pi-Christian-Brad-2012-sq-300x300.jpg"
   },
   {
     "name": "Elizabeth Head, PhD",
     "link": "https://cnlm.uci.edu/elizabeth-head",
     "title": "Professor",
-    "department": "Pathology and Laboratory Medicine",
-    "center": "UC Irvine Center for the Neurobiology of Learning and Memory",
-    "organization": "University of California, Irvine",
+    "email": "heade@uci.edu",
+    "affiliations": [
+      {
+        "center": "UC Irvine Center for the Neurobiology of Learning and Memory",
+        "school": "",
+        "department": "Pathology and Laboratory Medicine",
+        "organization": "University of California, Irvine",
+        "address": "1111 Gillespie Neuroscience Research Facility, Irvine, CA, United States of America, 92697"
+      }
+    ],
     "image": "https://cnlm.uci.edu/wp-content/uploads/sites/38/bb-plugin/cache/Elizabeth-Head-circle-3937a3d614226a2ca676022d7b939d8d-5f85f981a80b6.jpg"
   },
   {
     "name": "Mark Mapstone, PhD",
     "link": "https://cnlm.uci.edu/mapstone",
     "title": "Professor",
-    "department": "Neurology",
-    "center": "UC Irvine Center for the Neurobiology of Learning and Memory",
-    "organization": "University of California, Irvine",
+    "email": "mark.mapstone@uci.edu",
+    "affiliations": [
+      {
+        "center": "UC Irvine Center for the Neurobiology of Learning and Memory",
+        "school": "",
+        "department": "Neurology",
+        "organization": "University of California, Irvine",
+        "address": "839 Health Sciences Road, Sprague Hall, Room 218, Irvine, CA, United States of America, 92697"
+      }
+    ],
     "image": "https://cnlm.uci.edu/wp-content/uploads/sites/38/bb-plugin/cache/Mark-Mapstone-200x200-1-e1587502357844-circle-da3ba14610b34103cd84c03c0bd768bb-5ac7abb623a65.jpg"
   },
   {
     "name": "Herminia Diana Rosas, MD",
     "link": "https://researchers.mgh.harvard.edu/profile/3171895/Herminia-Rosas",
     "title": "Professor",
-    "department": "Neurology",
-    "center": "",
-    "organization": "Massachusetts General Hospital / Harvard University",
+    "email": "hrosas@mgh.harvard.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Neurology",
+        "organization": "Massachusetts General Hospital / Harvard University",
+        "address": "55 Fruit St, Boston, MA, United States of America, 02114"
+      }
+    ],
     "image": "https://www.actc-ds.org/wp-content/uploads/2020/02/DRosas-headshot.jpg"
   },
   {
     "name": "Florence Lai, MD",
     "link": "https://www.massgeneral.org/children/doctors/16689/florence-lai",
     "title": "Assistant Professor",
-    "department": "Neurology",
-    "center": "",
-    "organization": "Massachusetts General Hospital / Harvard University",
+    "email": "FLAI@mgh.harvard.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Neurology",
+        "organization": "Massachusetts General Hospital / Harvard University",
+        "address": "55 Fruit St, Boston, MA, United States of America, 02114"
+      }
+    ],
     "image": "https://px.massgeneral.connecthealthcare.com/Custom/Photos/HiRes/5037.jpg"
   },
   {
     "name": "Joseph H. Lee, DrPH",
     "link": "https://www.neurology.columbia.edu/profile/joseph-h-lee-drph",
     "title": "Professor",
-    "department": "Epidemiology",
-    "center": "Mailman School of Public Health",
-    "organization": "Columbia University",
+    "email": "jhl2@cumc.columbia.edu",
+    "affiliations": [
+      {
+        "center": "G. H. Sergievsky Center; Taub Institute for Research on Alzheimer’s Disease and the Aging Brain",
+        "school": "",
+        "department": "Neurology",
+        "organization": "Columbia University",
+        "address": "710 W 168th Street, New York, NY, United States of America, 10032"
+      },
+      {
+        "center": "",
+        "school": "Mailman School of Public Health",
+        "department": "Epidemiology",
+        "organization": "Columbia University",
+        "address": "722 West 168th Street, New York, NY, United States of America, 10032"
+      }
+    ],
     "image": "https://www.neurology.columbia.edu/sites/default/files/styles/cola_media_520/public/cups-profile/headshot/19dc6df0-903c-11f1-932e-6d9b0b610ef1.jpg?itok=zV_0s7Qs"
   },
   {
     "name": "Sharon Krinsky-McHale, PhD",
     "link": "https://opwdd.ny.gov/institute-basic-research-developmental-disabilities",
     "title": "Research Scientist",
-    "department": "",
-    "center": "",
-    "organization": "New York State Institute for Basic Research in Developmental Disabilities",
+    "email": "Sharon.Krinsky-McHale@opwdd.ny.gov",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "",
+        "organization": "New York State Institute for Basic Research in Developmental Disabilities",
+        "address": "1050 Forest Hill Road, Staten Island, NY, United States of America, 10314"
+      }
+    ],
     "image": "https://www.actc-ds.org/wp-content/uploads/2020/08/Sharon_Krinsky-McHale.jpg"
   },
   {
     "name": "Frederick A. Schmitt, PhD",
     "link": "https://medicine.uky.edu/users/fascom",
     "title": "Professor",
-    "department": "Neurology",
-    "center": "",
-    "organization": "University of Kentucky",
+    "email": "fascom@uky.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Neurology",
+        "organization": "University of Kentucky",
+        "address": "1000 S. Limestone, University of Kentucky, Lexington, KY, United States of America, 40536"
+      }
+    ],
     "image": "https://medicine.uky.edu/sites/default/files/styles/profile_page_image/public/user/images/picture-5518-1650669552.png?h=cc7a4896&itok=K3-10VhY"
   },
   {
     "name": "Jordan P. Harp, PhD",
     "link": "https://ukhealthcare.uky.edu/doctors/jordan-harp",
     "title": "Associate Professor",
-    "department": "Neurology",
-    "center": "",
-    "organization": "University of Kentucky",
+    "email": "jordanharp@uky.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Neurology",
+        "organization": "University of Kentucky",
+        "address": "1000 S. Limestone, University of Kentucky, Lexington, KY, United States of America, 40536"
+      }
+    ],
     "image": "https://ukhealthcare.uky.edu/sites/ukhc/files/styles/profile_detail/public/harp_jordanp_phd.jpg?itok=CeOsVwZD"
   },
   {
     "name": "Christy L. Hom, PhD",
     "link": "https://faculty.uci.edu/profile/?facultyId=6038",
-    "title": "Associate Clinical Professor",
-    "email": "",
+    "title": "Clinical Professor",
+    "email": "homc@uci.edu",
     "affiliations": [
       {
         "center": "",
         "school": "",
         "department": "Psychiatry & Human Behavior",
         "organization": "University of California, Irvine",
-        "address": ""
+        "address": "3800 W. Chapman Ave., Suite 500, Orange, CA, United States of America, 92868"
       }
     ],
     "image": "https://faculty.uci.edu/get_image?facultyId=6038"
@@ -136,21 +241,21 @@
     "name": "Sigan Hartley, PhD",
     "link": "https://www.waisman.wisc.edu/staff/hartley-sigan",
     "title": "Professor",
-    "email": "",
+    "email": "slhartley@wisc.edu",
     "affiliations": [
       {
         "center": "Waisman Center",
         "school": "",
         "department": "",
         "organization": "University of Wisconsin-Madison",
-        "address": ""
+        "address": "1500 Highland Ave. Room 559, Madison, WI, United States of America, 53705"
       },
       {
         "center": "",
         "school": "School of Human Ecology",
         "department": "Human Development and Family Studies",
         "organization": "University of Wisconsin-Madison",
-        "address": ""
+        "address": "Nancy Nicholas Hall, 1300 Linden Drive, Madison, WI, United States of America, 53706"
       }
     ],
     "image": "https://www.waisman.wisc.edu/wp-content/uploads/sites/699/2018/06/Hartley-Sigan-400x400-1.jpg"
@@ -159,81 +264,144 @@
     "name": "Shahid Zaman, MD, PhD",
     "link": "https://www.psychiatry.cam.ac.uk/staff/dr-shahid-zaman",
     "title": "Assistant Professor",
-    "department": "Psychiatry",
-    "center": "Cambridge Intellectual Disability Research Group",
-    "organization": "University of Cambridge",
+    "email": "shz10@medschl.cam.ac.uk",
+    "affiliations": [
+      {
+        "center": "Cambridge Intellectual and Developmental Disabilities Research Group",
+        "school": "",
+        "department": "Psychiatry",
+        "organization": "University of Cambridge",
+        "address": "Douglas House, 18b Trumpington Road, Cambridge, CB2 8AH, UK"
+      }
+    ],
     "image": "https://www.actc-ds.org/wp-content/uploads/2019/09/SZaman-headshot-1.jpg"
   },
   {
     "name": "Stephanie Brown, PhD",
     "link": "https://www.lucy.cam.ac.uk/fellows/dr-stephanie-brown",
     "title": "Assistant Professor",
-    "department": "Psychiatry",
-    "center": "",
-    "organization": "University of Cambridge",
+    "email": "sb2403@medschl.cam.ac.uk",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Psychiatry",
+        "organization": "University of Cambridge",
+        "address": "Douglas House, 18b Trumpington Road, Cambridge, CB2 8AH, UK"
+      }
+    ],
     "image": "https://www.lucy.cam.ac.uk/sites/default/files/styles/650x650_scale_and_crop/public/fellow-images/Stephanie%20Brown.jpg?itok=HLrYEjy6"
   },
   {
     "name": "Beau M. Ances, MD, PhD",
     "link": "https://neurology.wustl.edu/people/beau-ances-md-phd/",
     "title": "Professor",
-    "department": "Neurology",
-    "center": "",
-    "organization": "Washington University in St. Louis",
+    "email": "bances@wustl.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Neurology",
+        "organization": "Washington University in St. Louis",
+        "address": "600 South Euclid Avenue, St. Louis, MO, United States of America, 63110"
+      }
+    ],
     "image": "https://myds-cache.wustl.edu/qyr/profilepics/bances.webp"
   },
   {
     "name": "Lauren T. Ptomey, PhD",
     "link": "https://www.kumc.edu/lptomey.html",
     "title": "Associate Professor",
-    "department": "Internal Medicine",
-    "center": "Division of Physical Activity and Weight Management",
-    "organization": "University of Kansas Medical Center",
+    "email": "lptomey@kumc.edu",
+    "affiliations": [
+      {
+        "center": "Division of Physical Activity and Weight Management",
+        "school": "",
+        "department": "Internal Medicine",
+        "organization": "University of Kansas Medical Center",
+        "address": "3901 Rainbow Blvd, Kansas City, KS, United States of America, 66160"
+      }
+    ],
     "image": "https://www.kumc.edu/images/_faculty/ptomey-lauren.jpg"
   },
   {
-    "name": "Jeff Burns, MD",
+    "name": "Jeffrey M. Burns, MD",
     "link": "https://www.kumc.edu/jburns2.html",
     "title": "Professor",
-    "department": "Neurology",
-    "center": "University of Kansas Alzheimer’s Disease Center",
-    "organization": "University of Kansas Medical Center",
+    "email": "jburns2@kumc.edu",
+    "affiliations": [
+      {
+        "center": "KU Alzheimer’s Disease Research Center",
+        "school": "",
+        "department": "Neurology",
+        "organization": "University of Kansas Medical Center",
+        "address": "4350 Shawnee Mission Pkwy, Fairway, KS, United States of America, 66205"
+      }
+    ],
     "image": "https://www.kumc.edu/images/_faculty/burns-jeffrey.jpg"
   },
   {
     "name": "Ann D. Cohen, PhD",
     "link": "https://www.psychiatry.pitt.edu/about-us/our-people/faculty/ann-d-cohen-phd",
     "title": "Associate Professor",
-    "department": "Psychiatry",
-    "center": "",
-    "organization": "University of Pittsburgh",
+    "email": "cohenad@upmc.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Psychiatry",
+        "organization": "University of Pittsburgh",
+        "address": "3811 O'Hara St., Pittsburgh, PA, United States of America, 15213"
+      }
+    ],
     "image": "https://www.psychiatry.pitt.edu/sites/default/files/styles/faculty_headshot/public/2017-11/925.JPG.webp?h=fed4b1f5&itok=vwrwcHaa"
   },
   {
     "name": "Adam M. Brickman, PhD",
     "link": "https://www.neurology.columbia.edu/profile/adam-m-brickman-phd",
     "title": "Professor",
-    "department": "Neurology",
-    "center": "",
-    "organization": "Columbia University",
+    "email": "amb2139@cumc.columbia.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Neurology",
+        "organization": "Columbia University",
+        "address": "710 West 168th Street, New York, NY, United States of America, 10032"
+      }
+    ],
     "image": "https://www.neurology.columbia.edu/sites/default/files/styles/cola_media_520/public/cups-profile/headshot/53958390-f91d-11ef-abec-d993314b78db.jpg?itok=eYyWtuiN"
   },
   {
     "name": "Melissa Petersen, PhD",
     "link": "https://experts.unthsc.edu/en/persons/melissa-petersen/",
-    "title": "Assistant Professor",
-    "department": "Family Medicine and Osteopathic Manipulative Medicine",
-    "center": "",
-    "organization": "University of North Texas Health Science Center",
+    "title": "Associate Professor",
+    "email": "Melissa.Petersen@unthealth.edu",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Family Medicine and Osteopathic Manipulative Medicine",
+        "organization": "UNT Health Fort Worth",
+        "address": "855 Montgomery St., Fort Worth, TX, United States of America, 76107"
+      }
+    ],
     "image": "https://experts.unthsc.edu/files-asset/83905838/Melissa_Peterson_EXPERTS_Profile.jpg?w=320&f=webp"
   },
   {
     "name": "Carol Salas, PsyD",
     "link": "https://www.aucd.org/directory-contact?id=11665",
     "title": "Director",
-    "department": "",
-    "center": "Center for Excellence on Developmental Disabilities/IDD",
-    "organization": "Puerto Rico University",
+    "email": "carol.salas@upr.edu",
+    "affiliations": [
+      {
+        "center": "University Center for Excellence on Developmental Disabilities",
+        "school": "",
+        "department": "",
+        "organization": "University of Puerto Rico",
+        "address": "Graduate School of Public Health, Medical Sciences Campus, University of Puerto Rico, P.O. Box 365067, San Juan, PR, United States of America, 00936-5067"
+      }
+    ],
     "image": "https://systems.aucd.org/directory/62/Carol%20Salas.png"
   }
 ]

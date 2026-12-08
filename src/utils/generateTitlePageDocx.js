@@ -11,8 +11,36 @@ import { ACKNOWLEDGEMENTS } from "../text/acknowledgements";
 const FONT = "Arial";
 const BASE_SIZE = 22; // 11pt (docx sizes are in half-points)
 
-function buildAffiliation({ center, department, organization }) {
-  return [center, department, organization]
+// Turns [1, 2, 3, 5] into "1-3,5". Two consecutive numbers become "1-2".
+function formatAffiliationNumbers(numbers) {
+  const sorted = [...new Set(numbers)].sort((a, b) => a - b);
+  const groups = [];
+  let start = null;
+  let prev = null;
+
+  for (const n of sorted) {
+    if (start === null) {
+      start = prev = n;
+    } else if (n === prev + 1) {
+      prev = n;
+    } else {
+      groups.push([start, prev]);
+      start = prev = n;
+    }
+  }
+  if (start !== null) groups.push([start, prev]);
+
+  return groups.map(([a, b]) => (a === b ? String(a) : `${a}-${b}`)).join(",");
+}
+
+function buildAffiliation({
+  center,
+  school,
+  department,
+  organization,
+  address,
+}) {
+  return [center, school, department, organization, address]
     .map((part) => (part || "").trim())
     .filter(Boolean)
     .join(", ");
@@ -22,17 +50,23 @@ export async function generateTitlePageDocx({ title, authors }) {
   // 1. Assign each unique organization a number, in order of first appearance
   const affiliationNumbers = new Map();
   authors.forEach((author) => {
-    const affiliation = buildAffiliation(author);
-    if (affiliation && !affiliationNumbers.has(affiliation)) {
-      affiliationNumbers.set(affiliation, affiliationNumbers.size + 1);
-    }
+    author.affiliations.forEach((affiliation) => {
+      const authorAffiliation = buildAffiliation(affiliation);
+      if (authorAffiliation && !affiliationNumbers.has(authorAffiliation)) {
+        affiliationNumbers.set(authorAffiliation, affiliationNumbers.size + 1);
+      }
+    });
   });
 
   // 2. Build the inline author line: Name¹, Name², Name¹, and Name³
   const authorRuns = [];
   authors.forEach((author, index) => {
-    const affiliation = buildAffiliation(author);
-    const number = affiliation ? affiliationNumbers.get(affiliation) : null;
+    const numbers = author.affiliations
+      .map((affiliation) => buildAffiliation(affiliation))
+      .filter(Boolean)
+      .map((key) => affiliationNumbers.get(key));
+
+    const label = formatAffiliationNumbers(numbers);
 
     authorRuns.push(
       new TextRun({
@@ -42,10 +76,10 @@ export async function generateTitlePageDocx({ title, authors }) {
       }),
     );
 
-    if (number) {
+    if (label) {
       authorRuns.push(
         new TextRun({
-          text: String(number),
+          text: label,
           superScript: true,
           font: FONT,
           size: BASE_SIZE,
@@ -58,7 +92,7 @@ export async function generateTitlePageDocx({ title, authors }) {
     if (!isLast) {
       authorRuns.push(
         new TextRun({
-          text: isSecondToLast && authors.length > 1 ? ", and " : ", ",
+          text: isSecondToLast ? ", and " : ", ",
           font: FONT,
           size: BASE_SIZE,
         }),
@@ -71,7 +105,7 @@ export async function generateTitlePageDocx({ title, authors }) {
     ([affiliation, number]) =>
       new Paragraph({
         alignment: AlignmentType.LEFT,
-        spacing: { after: 40 },
+        spacing: { after: 80 },
         children: [
           new TextRun({
             text: String(number),
