@@ -4,6 +4,7 @@
     "link": "https://www.kumc.edu/bhelsel.html",
     "title": "Assistant Professor",
     "email": "bhelsel@kumc.edu",
+    "role": "BDM Core",
     "affiliations": [
       {
         "center": "KU Alzheimer’s Disease Research Center",
@@ -20,6 +21,7 @@
     "link": "https://www.columbiapsychiatry.org/profile/howard-f-andrews-phd",
     "title": "Associate Professor",
     "email": "Howard.Andrews@nyspi.columbia.edu",
+    "role": "BDM Core",
     "affiliations": [
       {
         "center": "",
@@ -36,6 +38,7 @@
     "link": "https://www.psychiatry.pitt.edu/about-us/our-people/faculty/dana-l-tudorascu-phd",
     "title": "Associate Professor",
     "email": "dlt30@pitt.edu",
+    "role": "BDM Core",
     "affiliations": [
       {
         "center": "",
@@ -52,6 +55,7 @@
     "link": "https://www.psychiatry.pitt.edu/about-us/our-people/faculty/benjamin-l-handen-phd",
     "title": "Professor",
     "email": "handenbl@upmc.edu",
+    "role": "MPI",
     "affiliations": [
       {
         "center": "",
@@ -68,6 +72,7 @@
     "link": "https://www.psychiatry.wisc.edu/staff/christian-bradley",
     "title": "Professor",
     "email": "bchristian@wisc.edu",
+    "role": "MPI",
     "affiliations": [
       {
         "center": "Waisman Center",
@@ -91,6 +96,7 @@
     "link": "https://cnlm.uci.edu/elizabeth-head",
     "title": "Professor",
     "email": "heade@uci.edu",
+    "role": "MPI",
     "affiliations": [
       {
         "center": "UC Irvine Center for the Neurobiology of Learning and Memory",
@@ -107,6 +113,7 @@
     "link": "https://cnlm.uci.edu/mapstone",
     "title": "Professor",
     "email": "mark.mapstone@uci.edu",
+    "role": "MPI",
     "affiliations": [
       {
         "center": "UC Irvine Center for the Neurobiology of Learning and Memory",
@@ -123,6 +130,7 @@
     "link": "https://researchers.mgh.harvard.edu/profile/3171895/Herminia-Rosas",
     "title": "Professor",
     "email": "hrosas@mgh.harvard.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -139,6 +147,7 @@
     "link": "https://www.massgeneral.org/children/doctors/16689/florence-lai",
     "title": "Assistant Professor",
     "email": "FLAI@mgh.harvard.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -155,6 +164,7 @@
     "link": "https://www.neurology.columbia.edu/profile/joseph-h-lee-drph",
     "title": "Professor",
     "email": "jhl2@cumc.columbia.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "G. H. Sergievsky Center; Taub Institute for Research on Alzheimer’s Disease and the Aging Brain",
@@ -178,6 +188,7 @@
     "link": "https://opwdd.ny.gov/institute-basic-research-developmental-disabilities",
     "title": "Research Scientist",
     "email": "Sharon.Krinsky-McHale@opwdd.ny.gov",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -194,6 +205,7 @@
     "link": "https://medicine.uky.edu/users/fascom",
     "title": "Professor",
     "email": "fascom@uky.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -210,6 +222,7 @@
     "link": "https://ukhealthcare.uky.edu/doctors/jordan-harp",
     "title": "Associate Professor",
     "email": "jordanharp@uky.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -222,10 +235,28 @@
     "image": "https://ukhealthcare.uky.edu/sites/ukhc/files/styles/profile_detail/public/harp_jordanp_phd.jpg?itok=CeOsVwZD"
   },
   {
+    "name": "Ira T. Lott, MD",
+    "link": "https://faculty.uci.edu/profile/?facultyId=3119",
+    "title": "Professor",
+    "email": "itlott@uci.edu",
+    "role": "Site Lead",
+    "affiliations": [
+      {
+        "center": "",
+        "school": "",
+        "department": "Pediatrics",
+        "organization": "University of California, Irvine",
+        "address": "101 The City Drive, Orange, CA, United States of America, 92868"
+      }
+    ],
+    "image": "https://faculty.uci.edu/get_image?facultyId=3119"
+  },
+  {
     "name": "Christy L. Hom, PhD",
     "link": "https://faculty.uci.edu/profile/?facultyId=6038",
     "title": "Clinical Professor",
     "email": "homc@uci.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -242,6 +273,7 @@
     "link": "https://www.waisman.wisc.edu/staff/hartley-sigan",
     "title": "Professor",
     "email": "slhartley@wisc.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "Waisman Center",
@@ -265,6 +297,7 @@
     "link": "https://www.psychiatry.cam.ac.uk/staff/dr-shahid-zaman",
     "title": "Assistant Professor",
     "email": "shz10@medschl.cam.ac.uk",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "Cambridge Intellectual and Developmental Disabilities Research Group",
@@ -281,6 +314,7 @@
     "link": "https://www.lucy.cam.ac.uk/fellows/dr-stephanie-brown",
     "title": "Assistant Professor",
     "email": "sb2403@medschl.cam.ac.uk",
+    "role": "",
     "affiliations": [
       {
         "center": "",
@@ -297,6 +331,7 @@
     "link": "https://neurology.wustl.edu/people/beau-ances-md-phd/",
     "title": "Professor",
     "email": "bances@wustl.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -313,6 +348,7 @@
     "link": "https://www.kumc.edu/lptomey.html",
     "title": "Associate Professor",
     "email": "lptomey@kumc.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "Division of Physical Activity and Weight Management",
@@ -329,6 +365,7 @@
     "link": "https://www.kumc.edu/jburns2.html",
     "title": "Professor",
     "email": "jburns2@kumc.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "KU Alzheimer’s Disease Research Center",
@@ -345,6 +382,7 @@
     "link": "https://www.psychiatry.pitt.edu/about-us/our-people/faculty/ann-d-cohen-phd",
     "title": "Associate Professor",
     "email": "cohenad@upmc.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -361,6 +399,7 @@
     "link": "https://www.neurology.columbia.edu/profile/adam-m-brickman-phd",
     "title": "Professor",
     "email": "amb2139@cumc.columbia.edu",
+    "role": "Site Lead",
     "affiliations": [
       {
         "center": "",
@@ -377,6 +416,7 @@
     "link": "https://experts.unthsc.edu/en/persons/melissa-petersen/",
     "title": "Associate Professor",
     "email": "Melissa.Petersen@unthealth.edu",
+    "role": "",
     "affiliations": [
       {
         "center": "",
@@ -393,6 +433,7 @@
     "link": "https://www.aucd.org/directory-contact?id=11665",
     "title": "Director",
     "email": "carol.salas@upr.edu",
+    "role": "",
     "affiliations": [
       {
         "center": "University Center for Excellence on Developmental Disabilities",

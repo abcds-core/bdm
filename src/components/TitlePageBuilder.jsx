@@ -1,6 +1,9 @@
 import { useState } from "react";
 import { GripVertical, X, Plus, UserPlus } from "lucide-react";
 import "./TitlePageBuilder.css";
+import AddGuestModal from "./AddGuestModal";
+import AuthorPicker from "./AuthorPicker";
+import { getMPIs, getSiteLeads } from "../utils/useAuthorSearch";
 
 const NOTE_COLORS = [
   "note--amber",
@@ -13,37 +16,23 @@ const NOTE_ROTATIONS = [-3, 2, -2, 3, -1, 1.5];
 
 export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
   const [title, setTitle] = useState("");
-  const [pool, setPool] = useState(
-    teamMembers.map((m, i) => ({ id: `team-${i}`, ...m, isGuest: false })),
-  );
   const [ordered, setOrdered] = useState([]);
-  const [guestName, setGuestName] = useState("");
-  const [guestOrg, setGuestOrg] = useState("");
+  const [guestOpen, setGuestOpen] = useState(false);
+  const [guestPrefill, setGuestPrefill] = useState("");
   const [dragIndex, setDragIndex] = useState(null);
-
-  function addFromPool(member) {
-    setPool((p) => p.filter((m) => m.id !== member.id));
-    setOrdered((o) => [...o, member]);
-  }
 
   function removeFromOrdered(member) {
     setOrdered((o) => o.filter((m) => m.id !== member.id));
-    if (!member.isGuest) {
-      setPool((p) => [...p, member]);
-    }
   }
 
-  function addGuest() {
-    if (!guestName.trim()) return;
+  function addGuest({ name, organization }) {
     const guest = {
       id: `guest-${Date.now()}`,
-      name: guestName.trim(),
-      organization: guestOrg.trim(),
+      name,
+      affiliations: [{ organization }],
       isGuest: true,
     };
     setOrdered((o) => [...o, guest]);
-    setGuestName("");
-    setGuestOrg("");
   }
 
   function handleDragStart(index) {
@@ -76,6 +65,30 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
       })),
     });
   }
+
+  function openGuestModal(name = "") {
+    setGuestPrefill(name);
+    setGuestOpen(true);
+  }
+
+  function addMPIs() {
+    setOrdered((current) => {
+      const have = new Set(current.map((m) => m.id));
+      const toAdd = getMPIs().filter((a) => !have.has(a.id));
+      return [...current, ...toAdd];
+    });
+  }
+
+  function addSiteLeads() {
+    setOrdered((current) => {
+      const have = new Set(current.map((m) => m.id));
+      const toAdd = getSiteLeads().filter((a) => !have.has(a.id));
+      return [...current, ...toAdd];
+    });
+  }
+
+  const selectedIds = new Set(ordered.map((m) => m.id));
+
   return (
     <div className="tpb">
       <div className="tpb__notes-section">
@@ -114,7 +127,6 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
               </div>
               <span className="tpb__note-name">{member.name}</span>
               <span className="tpb__note-org">
-                {member.affiliations[0].organization}
                 {member.isGuest && <em className="tpb__guest-tag"> · guest</em>}
               </span>
             </div>
@@ -135,23 +147,22 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
       </div>
 
       <div className="tpb__toolbar">
-        <input
-          type="text"
-          value={guestName}
-          onChange={(e) => setGuestName(e.target.value)}
-          placeholder="Name"
-          className="tpb__input tpb__input--sm"
-        />
-        <input
-          type="text"
-          value={guestOrg}
-          onChange={(e) => setGuestOrg(e.target.value)}
-          placeholder="Organization"
-          className="tpb__input tpb__input--sm"
-        />
-        <button type="button" className="tpb__add-guest-btn" onClick={addGuest}>
+        <button
+          type="button"
+          className="tpb__quick-select-btn"
+          onClick={addMPIs}
+        >
           <UserPlus size={14} />
-          Add
+          Add MPIs
+        </button>
+
+        <button
+          type="button"
+          className="tpb__quick-select-btn"
+          onClick={addSiteLeads}
+        >
+          <UserPlus size={14} />
+          Add Site Leads
         </button>
 
         <button
@@ -164,32 +175,18 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
         </button>
       </div>
 
-      <div className="tpb__pool">
-        <h3 className="tpb__heading">Team</h3>
-        {pool.length === 0 && (
-          <p className="tpb__empty">All team members added.</p>
-        )}
-        <div className="tpb__pool-grid">
-          {pool.map((member) => (
-            <div key={member.id} className="tpb__pool-card">
-              <div className="tpb__pool-card-text">
-                <span className="tpb__name">{member.name}</span>
-                <span className="tpb__org">
-                  {member.affiliations[0].organization}
-                </span>
-              </div>
-              <button
-                type="button"
-                className="tpb__icon-btn"
-                onClick={() => addFromPool(member)}
-                aria-label={`Add ${member.name}`}
-              >
-                <Plus size={14} />
-              </button>
-            </div>
-          ))}
-        </div>
-      </div>
+      <AuthorPicker
+        selectedIds={selectedIds}
+        onSelect={(author) => setOrdered((o) => [...o, author])}
+        onCreate={openGuestModal}
+      />
+
+      <AddGuestModal
+        open={guestOpen}
+        initialName={guestPrefill}
+        onClose={() => setGuestOpen(false)}
+        onAdd={addGuest}
+      />
     </div>
   );
 }

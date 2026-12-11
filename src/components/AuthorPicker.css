@@ -1,0 +1,55 @@
+.tpb__picker {
+  position: relative;
+  width: 90%;
+  margin: 0 auto;
+}
+.tpb__picker .tpb__input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tpb__results {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0; /* matches the input width */
+  z-index: 10;
+  margin: 0;
+  padding: 4px;
+  list-style: none; /* removes the bullets */
+  max-height: 220px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.12);
+}
+
+.tpb__result {
+  list-style: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem; /* smaller text */
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tpb__result.is-active {
+  background: #f2f4f7;
+}
+.tpb__result-name {
+  color: #101828;
+}
+.tpb__result-org {
+  color: #667085;
+  font-size: 0.74rem;
+}
+
+.tpb__result--create {
+  color: #344054;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

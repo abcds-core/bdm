@@ -10,6 +10,8 @@
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
+  width: 90%;
+  margin: 0 auto;
 }
 
 .tpb__field label {
@@ -48,7 +50,7 @@
   font-size: 0.82rem;
 }
 
-.tpb__add-guest-btn {
+.tpb__quick-select-btn {
   display: flex;
   align-items: center;
   gap: 0.35rem;
@@ -61,10 +63,11 @@
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
+  margin-left: 40px;
   transition: background 0.15s ease;
 }
 
-.tpb__add-guest-btn:hover {
+.tpb__quick-select-btn:hover {
   background: #263449;
 }
 
@@ -184,6 +187,8 @@
   border: 1px solid #1e293b;
   border-radius: 14px;
   padding: 1rem;
+  width: 90%;
+  margin: 20px auto 0px auto;
 }
 
 .tpb__notes {
