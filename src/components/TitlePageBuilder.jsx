@@ -4,6 +4,7 @@ import "./TitlePageBuilder.css";
 import AddGuestModal from "./AddGuestModal";
 import AuthorPicker from "./AuthorPicker";
 import { getMPIs, getSiteLeads } from "../utils/useAuthorSearch";
+import { downloadCSV } from "../utils/downloadCSV";
 
 const NOTE_COLORS = [
   "note--amber",
@@ -66,6 +67,11 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
     });
   }
 
+  function handleEmails() {
+    const emails = ordered.map(({ name, email }) => ({ name, email }));
+    downloadCSV(emails, "author_emails.csv");
+  }
+
   function openGuestModal(name = "") {
     setGuestPrefill(name);
     setGuestOpen(true);
@@ -91,6 +97,14 @@ export default function TitlePageBuilder({ teamMembers = [], onGenerate }) {
 
   return (
     <div className="tpb">
+      <button
+        type="button"
+        className="tpb__emails-btn"
+        onClick={handleEmails}
+        disabled={ordered.length === 0}
+      >
+        Download Emails
+      </button>
       <div className="tpb__notes-section">
         <h3 className="tpb__heading">Title Page Order</h3>
         {ordered.length === 0 && (
